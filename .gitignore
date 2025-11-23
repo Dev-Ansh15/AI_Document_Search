@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Ignore environment variables file
+backend/.env
+
+# Ignore local FAISS database files
+faiss_indexes/

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+transformers
+torch
+weaviate-client==3.26.2
+redis==4.3.4
+wikipedia-api
+pinecone
+faiss-cpu
+python-dotenv
+ollama
+pypdf
+python-multipart
+langchain-text-splitters
